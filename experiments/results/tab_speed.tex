@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Median Throughput Over Seven Runs (Samples per Second)}
+\label{tab:speed}
+\begin{tabular}{lc}
+\toprule
+Implementation & Throughput \\
+\midrule
+C filter, \texttt{-O2} & $4.45\times 10^{7}$ \\
+C full convolution, $10^4$ taps & $1.54\times 10^{5}$ \\
+Python filter, \texttt{step()} & $1.14\times 10^{5}$ \\
+Python filter, \texttt{predict()} & $6.02\times 10^{5}$ \\
+NumPy full convolution, $10^4$ taps & $5.02\times 10^{5}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

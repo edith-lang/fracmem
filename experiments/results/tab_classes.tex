@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{Median RelRMSE (\%) on Test Signals of $10^4$ Samples}
+\label{tab:classes}
+\begin{tabular}{lccccc}
+\toprule
+Signal class & FIR 48 & FIR 1000 & Analytic & Fit $T{=}3000$ & Fit $T{=}10^4$ \\
+\midrule
+White noise & 0.363 & 0.0145 & 0.00539 & $4.3\!\times\!10^{-5}$ & $5.7\!\times\!10^{-5}$ \\
+Random walk & 178 & 19.2 & 0.163 & 0.0362 & 0.00133 \\
+Sinusoid mixture & 10.2 & 0.306 & 0.0244 & $7.6\!\times\!10^{-4}$ & $3.9\!\times\!10^{-4}$ \\
+Unit step & 339 & 42 & 0.288 & 0.15 & 0.00185 \\
+\bottomrule
+\end{tabular}
+\end{table*}
